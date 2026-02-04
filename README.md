@@ -1,0 +1,1 @@
+"# Stock-Management-Flask-application" 
